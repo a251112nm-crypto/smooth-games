@@ -1,89 +1,16 @@
-```html
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Smooth Games</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVerse AI</title>
 
-<style>
-body{
-margin:0;
-font-family:Arial;
-background:#0d1117;
-color:white;
-}
+    <link rel="stylesheet" href="style.css">
 
-header{
-background:#161b22;
-padding:20px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-}
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-.logo{
-font-size:32px;
-font-weight:bold;
-color:#00d4ff;
-}
-
-input{
-padding:10px;
-width:250px;
-border:none;
-border-radius:8px;
-}
-
-.games{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-padding:40px;
-}
-
-.card{
-background:#161b22;
-border-radius:15px;
-overflow:hidden;
-transition:.3s;
-}
-
-.card:hover{
-transform:scale(1.04);
-}
-
-.card img{
-width:100%;
-height:220px;
-object-fit:cover;
-}
-
-.card h2{
-padding:15px;
-}
-
-.download{
-display:block;
-text-align:center;
-padding:15px;
-background:#00b894;
-color:white;
-text-decoration:none;
-font-size:18px;
-}
-
-.download:hover{
-background:#00d46f;
-}
-
-footer{
-text-align:center;
-padding:20px;
-background:#161b22;
-}
-</style>
-
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
@@ -91,45 +18,161 @@ background:#161b22;
 <header>
 
 <div class="logo">
-🎮 Smooth Games
+<i class="fa-solid fa-microchip"></i>
+TechVerse AI
 </div>
 
-<input type="text" placeholder="ابحث عن لعبة...">
+<nav>
+
+<a href="#">Home</a>
+<a href="#tools">AI Tools</a>
+<a href="#news">News</a>
+<a href="#games">Gaming</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<button id="themeBtn">
+<i class="fa-solid fa-moon"></i>
+</button>
 
 </header>
 
-<div class="games">
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Discover The Future Of Technology</h1>
+
+<p>
+Explore Artificial Intelligence,
+Gaming,
+Tech News,
+and the latest innovations.
+</p>
+
+<a href="#tools" class="btn">
+Explore Now
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+alt="AI">
+
+</div>
+
+</section>
+
+<section id="tools" class="section">
+
+<h2>Popular AI Tools</h2>
+
+<div class="cards">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600">
-<h2>GTA San Andreas</h2>
-<a class="download" href="#">
-تحميل
-</a>
+<i class="fa-solid fa-robot"></i>
+<h3>ChatGPT</h3>
+<p>Powerful AI Assistant.</p>
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600">
-<h2>Call of Duty</h2>
-<a class="download" href="#">
-تحميل
-</a>
+<i class="fa-brands fa-google"></i>
+<h3>Gemini</h3>
+<p>Google AI Platform.</p>
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600">
-<h2>Minecraft</h2>
-<a class="download" href="#">
-تحميل
-</a>
+<i class="fa-solid fa-brain"></i>
+<h3>Claude</h3>
+<p>Advanced AI by Anthropic.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-image"></i>
+<h3>Midjourney</h3>
+<p>Create amazing AI images.</p>
 </div>
 
 </div>
 
-<footer>
-© 2026 Smooth Games
+</section>
+
+<section id="news" class="section">
+
+<h2>Latest Tech News</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Artificial Intelligence</h3>
+<p>Discover the newest AI breakthroughs.</p>
+</div>
+
+<div class="card">
+<h3>Cyber Security</h3>
+<p>Stay protected with modern security tips.</p>
+</div>
+
+<div class="card">
+<h3>Space Technology</h3>
+<p>Explore future space missions.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="games" class="section">
+
+<h2>Gaming</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>EA SPORTS FC 26</h3>
+<p>Latest Football Experience.</p>
+</div>
+
+<div class="card">
+<h3>Minecraft</h3>
+<p>Unlimited Creativity.</p>
+</div>
+
+<div class="card">
+<h3>Call Of Duty</h3>
+<p>Action FPS.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer id="contact">
+
+<h2>TechVerse AI</h2>
+
+<p>
+Designed by Ahmed Nasser
+</p>
+
+<div class="social">
+
+<i class="fab fa-facebook"></i>
+<i class="fab fa-github"></i>
+<i class="fab fa-youtube"></i>
+
+</div>
+
+<p class="copy">
+© 2026 TechVerse AI. All Rights Reserved.
+</p>
+
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
-```
